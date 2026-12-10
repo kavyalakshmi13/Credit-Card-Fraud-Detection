@@ -1,5 +1,3 @@
-# Credit-Card-Fraud-Detection
-Credit Card Fraud Detection using Python, Machine Learning, Logistic Regression, Random Forest, and Hyperparameter Tuning.
 # Credit Card Fraud Detection Using Machine Learning
 
 ## Project Overview
